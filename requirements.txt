@@ -1,0 +1,30 @@
+# Install PyTorch first (see README.md), then:
+#   pip install -r requirements.txt
+
+# Model. These versions belong together, do not upgrade one alone.
+transformers==4.48.3
+tokenizers==0.21.0
+peft==0.20.0
+huggingface-hub>=0.25,<1.0
+accelerate
+timm
+einops
+
+# Synthetic data. Other versions can give different receipts or pixels.
+faker==40.41.0
+numpy==2.2.6
+Pillow==11.3.0
+
+# Training and testing
+pandas
+scikit-image
+# Only the headless OpenCV. A second OpenCV package would overwrite it.
+opencv-python-headless==4.12.0.88
+rembg[cpu]==2.0.69
+matplotlib
+psutil
+tqdm
+
+# Notebook
+jupyter
+ipywidgets

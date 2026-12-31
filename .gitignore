@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Original notebooks. Their saved outputs show real receipts.
+_original_backup/
+
+# Generated receipts, and the real ones in dataset/test. Never publish these.
+dataset/
+
+# Base model and trained models
+models/
+
+# Fonts copied from Kaggle
+fonts/
